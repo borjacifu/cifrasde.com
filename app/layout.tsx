@@ -6,7 +6,7 @@ import "./globals.css";
 const SITE_URL = "https://cifrasde.com";
 const SITE_TITLE = "Cifras de España — Red de datos públicos accesibles";
 const SITE_DESC =
-  "Cifras de España es una red de siete webs independientes que toma datos de fuentes públicas oficiales y los presenta de forma accesible y comparable.";
+  "Cifras de España es una red de doce webs independientes que toma datos de fuentes públicas oficiales y los presenta de forma accesible y comparable.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

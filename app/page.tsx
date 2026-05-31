@@ -164,7 +164,7 @@ export default function Home() {
             <span className="ocre-underline">España</span>.
           </h1>
           <p className="mt-7 max-w-[58ch] text-[17px] leading-relaxed text-[var(--color-ink-soft)] sm:text-[18px]">
-            Una red de <strong className="font-medium text-[var(--color-ink)]">siete webs</strong>{" "}
+            Una red de <strong className="font-medium text-[var(--color-ink)]">doce webs</strong>{" "}
             independientes que toma datos de organismos públicos oficiales —
             INE, Banco de España, ministerios, REE— y los publica de forma
             navegable, comparable y sin filtros editoriales.
@@ -177,7 +177,7 @@ export default function Home() {
               <span>
                 Las{" "}
                 <span className="font-mono tabular text-[var(--color-accent)]">
-                  7
+                  {SITES.length}
                 </span>{" "}
                 webs
               </span>
@@ -216,7 +216,7 @@ export default function Home() {
           aria-label="Indicadores del proyecto"
         >
           <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-md border bg-[var(--color-line)] hairline lg:mt-1">
-            <Stat label="Webs verticales" value="07" />
+            <Stat label="Webs verticales" value={String(SITES.length).padStart(2, "0")} />
             <Stat label="Fuentes públicas" value={String(TOTAL_SOURCES).padStart(2, "0")} />
             <Stat label="Idioma" value="ES" />
             <Stat label="Sesgo editorial" value="·00·" />
@@ -253,7 +253,7 @@ export default function Home() {
             Seguridad Social, Eurostat y otros organismos, las normaliza,
             las contextualiza y las publica en webs especializadas por
             temática: una para la luz, otra para los carburantes, otra
-            para los salarios, y así hasta siete.
+            para los salarios, y así hasta doce.
           </p>
           <p>
             Cada web es independiente. Cada cifra cita su fuente, su
@@ -281,11 +281,11 @@ export default function Home() {
               className="mt-5 text-[30px] leading-[1.08] tracking-[-0.015em] sm:text-[38px]"
               style={{ fontFamily: "var(--font-display)", fontWeight: 400 }}
             >
-              Siete webs, siete temas.
+              Doce webs, doce temas.
             </h2>
           </div>
           <span className="hidden font-mono text-[12px] text-[var(--color-mute)] sm:inline">
-            01 — 07
+            01 — {String(SITES.length).padStart(2, "0")}
           </span>
         </div>
 

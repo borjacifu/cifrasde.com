@@ -8,12 +8,36 @@ export type Site = {
 
 export const SITES: Site[] = [
   {
+    domain: "autonomosde.com",
+    display: "autónomos",
+    tag: "Autónomos",
+    topic:
+      "Cuota de autónomos (RETA), IRPF por módulos, bonificaciones y afiliación.",
+    href: "https://autonomosde.com",
+  },
+  {
+    domain: "desempleode.com",
+    display: "desempleo",
+    tag: "Empleo",
+    topic:
+      "Paro registrado, prestaciones y subsidios, EPA y cobertura del desempleo.",
+    href: "https://desempleode.com",
+  },
+  {
     domain: "electricidadde.com",
     display: "electricidad",
     tag: "Energía",
     topic:
       "Precio horario de la luz, mix de generación, factura PVPC y autoconsumo.",
     href: "https://electricidadde.com",
+  },
+  {
+    domain: "funcionariosde.com",
+    display: "funcionarios",
+    tag: "Función pública",
+    topic:
+      "Retribuciones, subidas salariales, IPC y acuerdos de la función pública.",
+    href: "https://funcionariosde.com",
   },
   {
     domain: "gasolinade.com",
@@ -32,6 +56,14 @@ export const SITES: Site[] = [
     href: "https://impuestosde.com",
   },
   {
+    domain: "oposicionesde.com",
+    display: "oposiciones",
+    tag: "Empleo público",
+    topic:
+      "Convocatorias, plazas, grupos EBEP y oferta de empleo público por organismo.",
+    href: "https://oposicionesde.com",
+  },
+  {
     domain: "pensionde.com",
     display: "pensión",
     tag: "Pensiones",
@@ -46,6 +78,14 @@ export const SITES: Site[] = [
     topic:
       "Salario por profesión, sector, comunidad, sexo, edad y estudios.",
     href: "https://salariode.com",
+  },
+  {
+    domain: "subvencionesde.com",
+    display: "subvenciones",
+    tag: "Ayudas públicas",
+    topic:
+      "Convocatorias de ayudas y subvenciones públicas (BDNS): volumen, finalidades y plazos.",
+    href: "https://subvencionesde.com",
   },
   {
     domain: "sueldode.com",

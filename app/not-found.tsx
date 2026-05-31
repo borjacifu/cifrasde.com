@@ -16,7 +16,7 @@ export default function NotFound() {
       </h1>
       <p className="mt-6 max-w-[44ch] text-[16px] leading-relaxed text-[var(--color-ink-soft)]">
         La página que buscas no está publicada. Vuelve al índice y elige
-        una de las siete webs de la red.
+        una de las doce webs de la red.
       </p>
       <Link
         href="/"
