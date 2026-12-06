@@ -10,7 +10,15 @@ Hub público del proyecto **Cifras de España**: red de 12 webs verticales con d
 - Tailwind CSS 4
 - Fuente `geist` (Sans + Mono)
 
-Sin BBDD, sin backend, sin analítica, sin formularios. Todo SSG estático.
+La portada y las páginas legales son estáticas. La ruta dinámica `/p/[slug]` consulta el destino registrado por el panel y responde con una redirección temporal 302. Los cambios y altas del panel se aplican sin desplegar de nuevo.
+
+## Enlaces de publicaciones
+
+Aplicar una sola vez la migración de `supabase/migrations` en el proyecto del panel. Configurar en el servidor `CIFRAS_SUPABASE_URL` y `CIFRAS_SUPABASE_ANON_KEY` con la URL y la clave anónima. La función SQL solo devuelve el destino y los UTM de un slug exacto. No requiere la clave administrativa.
+
+Se admiten las webs de `app/data.ts` y el INE por un enlace histórico. Se conservan la consulta y el fragmento del destino. El origen UTM se toma de una plataforma reconocida en la petición, del referente o del registro, por ese orden. Sin referente puede quedar como rrss. La ruta no instala cookies ni guarda visitas. Un slug desconocido da 404 y una avería del servicio da 503.
+
+Ejecutar `node --experimental-strip-types --test tests/redirect.test.mjs` y `npm run build`. En producción comprobar con `curl -I https://cifrasde.com/p/desempleode-salto-paro-202612` y seguir el destino con `curl -IL`. Al añadir un dominio, revisar la lista permitida.
 
 ## Desarrollo local
 
@@ -32,7 +40,7 @@ npm run start
 
 1. Importa el repo `borjacifu/cifrasde.com` desde el dashboard de Vercel.
 2. Framework preset: **Next.js** (autodetectado).
-3. Build command: `next build` · Output: `.next` (por defecto). Sin variables de entorno.
+3. Build command: `next build` · Output: `.next` (por defecto). Configura las dos variables anteriores.
 4. Project name: `cifrasde-com`.
 5. Pulsa **Deploy**.
 
